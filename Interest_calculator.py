@@ -11,7 +11,7 @@
 #Gained per year is xxx
 
 #I have not put currency to this code.
-#The amount could be in any currency so it's universal.
+#The amount could be in any currency, so it's universal.
 
 principle = 0
 time = 0
@@ -80,4 +80,4 @@ print("--------------------")
 diff = compoundtotal - simple_total
 print(f"Difference between simple interest, {simple_total:,.2f}, and compound interest, {compoundtotal:,.2f}, is {diff:,.2f}")
 diffpercen = (diff/simple_interest) * 100
-print(f"Percentage gain over simple interest {diffpercen:,.2f}%")
+print(f"Percentage compound interest gain over simple interest {diffpercen:,.2f}%")
